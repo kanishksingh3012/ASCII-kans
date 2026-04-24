@@ -1,0 +1,9 @@
+streamlit>=1.32,<2.0
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+
+# Optional — enables the "Remove background" toggle. Heavy (~150 MB total
+# with onnxruntime), so comment out if you want a lighter deploy.
+rembg>=2.0
+onnxruntime>=1.15
